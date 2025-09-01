@@ -1,0 +1,28 @@
+[debug] [2025-09-01T23:20:58.819Z] ----------------------------------------------------------------------
+[debug] [2025-09-01T23:20:58.832Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Daisy\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-01T23:20:58.833Z] CLI Version:   14.15.1
+[debug] [2025-09-01T23:20:58.833Z] Platform:      win32
+[debug] [2025-09-01T23:20:58.833Z] Node Version:  v22.19.0
+[debug] [2025-09-01T23:20:58.834Z] Time:          Mon Sep 01 2025 18:20:58 GMT-0500 (Central Daylight Time)
+[debug] [2025-09-01T23:20:58.834Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-01T23:20:58.849Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-01T23:20:58.850Z] > authorizing via signed-in user (xueli.daisy@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Daisy\personal_website
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
